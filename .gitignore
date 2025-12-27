@@ -1,0 +1,20 @@
+# Python temporary files (Garbage)
+__pycache__/
+*.pyc
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Virtual Environments (Very Important - Do not upload your venv!)
+.venv/
+env/
+venv/
+ENV/
+
+# IDE settings (VS Code, PyCharm)
+.vscode/
+.idea/
+
+# Optional: Ignore processed data if you want users to generate it themselves
+# data/processed/
